@@ -6,7 +6,9 @@
 
 
 # ToDos
-- connect to database
+- implement connection method
+- implement reading categories method
+
 
 
 
@@ -17,5 +19,6 @@
 
 
 # Ideas
+- use spring boot
 - load sales figures from file
 - create mock-up for first screen
