@@ -6,8 +6,6 @@
 
 
 # ToDos
-- create DoR
-- create new branch
 - connect to database
 
 
@@ -15,7 +13,7 @@
 # Know-How
 - https://github.com/JetBrains/compose-jb/
 - https://github.com/JetBrains/compose-jb/tree/master/examples/imageviewer
-
+- http://ucanaccess.sourceforge.net/site.html#home
 
 
 # Ideas
