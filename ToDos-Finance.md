@@ -6,10 +6,8 @@
 
 
 # ToDos
-- implement reading categories method
-- clean up FinanceApplication
-  - move mainWindow to proper class
-  - replace SpringApplicationBuilder(FinanceApplication::class.java).headless(false).run(*args) with proper Kotlin call
+- move mainWindow to proper class
+- replace SpringApplicationBuilder(FinanceApplication::class.java).headless(false).run(*args) with proper Kotlin call
 
 
 
