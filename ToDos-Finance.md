@@ -6,8 +6,6 @@
 
 
 # ToDos
-- move mainWindow to proper class
-- replace SpringApplicationBuilder(FinanceApplication::class.java).headless(false).run(*args) with proper Kotlin call
 
 
 
