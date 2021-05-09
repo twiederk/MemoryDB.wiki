@@ -6,6 +6,11 @@
 
 
 # ToDos
+- order list of categories
+- create DoD
+- DoD
+- release version 0.2.0
+- pick requirements of version 0.3.0
 
 
 
@@ -16,7 +21,12 @@
 - https://www.youtube.com/watch?v=eNzO6dxDw08
 
 
+
 # Ideas
-- use spring boot
+- how to test screens in Jetpack for Desktop?
+- display scrollbar
+- change title of MainWindow
+- change size of Main Window
+- remove Hello World and Reset button from MainWindow
 - load sales figures from file
 - create mock-up for first screen
