@@ -6,10 +6,6 @@
 
 
 # ToDos
-- convert JdbcAccessTest into spring boot test
-  - move code of FinanceApplication to test
-  - rename JdbcAccessTest to something proper
-- implement connection method
 - implement reading categories method
 - clean up FinanceApplication
   - remove use of JdbcTemplate in run method
