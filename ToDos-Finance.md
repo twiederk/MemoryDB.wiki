@@ -6,6 +6,8 @@
 
 
 # ToDos
+- remove hard coded color from Divider
+- use own Theme (first from d20cs)
 - display scrollbar
 - order list of categories
 - change title of MainWindow
