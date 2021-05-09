@@ -6,7 +6,11 @@
 
 
 # ToDos
+- display scrollbar
 - order list of categories
+- change title of MainWindow
+- change size of MainWindow
+- remove Hello World and Reset button from MainWindow
 - create DoD
 - DoD
 - release version 0.2.0
@@ -24,9 +28,5 @@
 
 # Ideas
 - how to test screens in Jetpack for Desktop?
-- display scrollbar
-- change title of MainWindow
-- change size of Main Window
-- remove Hello World and Reset button from MainWindow
 - load sales figures from file
 - create mock-up for first screen
