@@ -8,7 +8,6 @@
 # ToDos
 - implement reading categories method
 - clean up FinanceApplication
-  - remove use of JdbcTemplate in run method
   - move mainWindow to proper class
   - replace SpringApplicationBuilder(FinanceApplication::class.java).headless(false).run(*args) with proper Kotlin call
 
