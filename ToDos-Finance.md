@@ -2,7 +2,6 @@
 
 
 
-
 # ToDos
 - DoD
 - release version 0.2.0
@@ -12,17 +11,8 @@
 
 
 # Know-How
-- https://github.com/JetBrains/compose-jb/
-- https://github.com/JetBrains/compose-jb/tree/master/examples/imageviewer
-- http://ucanaccess.sourceforge.net/site.html#home
-- https://www.youtube.com/watch?v=eNzO6dxDw08
 
 
 
 # Ideas
-- how to test screens in Jetpack for Desktop?
-- load sales figures from file
-- create mock-up for first screen
-- filter list of categories by name
-- display scrollbar for categories
-- mock database (jdbcTemplate) in CategoriesTest
+
