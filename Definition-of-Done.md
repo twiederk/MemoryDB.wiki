@@ -1,8 +1,6 @@
 - all code committed to VCS
-- all tests green
-- number of tests: 446 passed, 7 skipped / total: 453
-- check test coverage
-  Class: 76% | Method: 74% | Line: 67% | Branch: 53%
+- Tests passed: 4 of 4 tests
+- Test coverage:  Class: 60% | Method: 71% | Line: 55% | Branch: 0%
 - checked code with IntelliJ code inspection
 - squashed to one commit
 - merged into master branch
