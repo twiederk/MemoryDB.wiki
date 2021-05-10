@@ -1,0 +1,13 @@
+= Versions
+
+.Versions
+|===
+| Version | Features | Date   
+    
+|0.2.0
+a|* setup project (IntelliJ project, GitHub repository, Zeiterfassung)
+* connect to database
+* display ordered list of categories
+|10.05.2021
+
+|===
