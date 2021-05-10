@@ -10,4 +10,4 @@
 - turned requirements into features of version
 - send Know-How links to OnlineKnowHowList project
 - move ideas to backlog
-- maven install
+
