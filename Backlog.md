@@ -4,4 +4,6 @@
 - filter list of categories by name
 - display scrollbar for categories
 - close cmd window after starting app with Finance.bat
+- use Pull-Request feature of GitHub
+- check issue tracker for backlog
 
