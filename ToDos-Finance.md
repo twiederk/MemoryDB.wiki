@@ -6,7 +6,6 @@
 
 
 # ToDos
-- order list of categories
 - create DoD
 - DoD
 - release version 0.2.0
