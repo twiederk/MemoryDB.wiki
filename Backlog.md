@@ -4,3 +4,4 @@
 - filter list of categories by name
 - display scrollbar for categories
 - mock database (jdbcTemplate) in CategoriesTest
+- read database location from application.properties
