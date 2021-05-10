@@ -3,10 +3,10 @@
 - Test coverage:  Class: 60% | Method: 71% | Line: 55% | Branch: 0%
 - checked code with IntelliJ code inspection
 - squashed to one commit
-- merged into master branch
-  - deleted feature branch
-- released version from master branch (remove -SNAPSHOT from version in pom.xml)
+- merged into main branch
+- released version from main branch (remove -SNAPSHOT from version in build.gradle.kts)
 - pushed to GitHub
+- deleted feature branch
 - turned requirements into features of version
 - send Know-How links to OnlineKnowHowList project
 - move ideas to backlog
