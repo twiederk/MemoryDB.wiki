@@ -6,4 +6,5 @@
 - close cmd window after starting app with Finance.bat
 - use Pull-Request feature of GitHub
 - check issue tracker for backlog
+- create own banner
 
