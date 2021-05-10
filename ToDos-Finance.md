@@ -6,7 +6,6 @@
 
 
 # ToDos
-- display scrollbar
 - order list of categories
 - change title of MainWindow
 - change size of MainWindow
@@ -32,3 +31,4 @@
 - load sales figures from file
 - create mock-up for first screen
 - filter list of categories by name
+- display scrollbar for categories
