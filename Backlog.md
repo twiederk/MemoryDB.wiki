@@ -1,7 +1,7 @@
 - how to test screens in Jetpack for Desktop?
-- load sales figures from file
+- increase coverage in gui package
 - create mock-up for first screen
 - filter list of categories by name
 - display scrollbar for categories
-- mock database (jdbcTemplate) in CategoriesTest
-- read database location from application.properties
+- close cmd window after starting app with Finance.bat
+
