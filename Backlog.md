@@ -1,0 +1,6 @@
+- how to test screens in Jetpack for Desktop?
+- load sales figures from file
+- create mock-up for first screen
+- filter list of categories by name
+- display scrollbar for categories
+- mock database (jdbcTemplate) in CategoriesTest
