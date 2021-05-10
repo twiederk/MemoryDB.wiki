@@ -7,9 +7,6 @@
 
 # ToDos
 - order list of categories
-- change title of MainWindow
-- change size of MainWindow
-- remove Hello World and Reset button from MainWindow
 - create DoD
 - DoD
 - release version 0.2.0
