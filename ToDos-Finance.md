@@ -6,6 +6,10 @@
 
 
 # ToDos
+- open file
+- locate data to read in file
+- parse each data row to SalesFigure
+- return list of SalesFigure instances (SalesFigures)
 
 
 
