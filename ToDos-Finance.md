@@ -6,7 +6,7 @@
 
 
 # ToDos
-- create application.properties file in prod with path to database location
+- DoR
 
 
 
