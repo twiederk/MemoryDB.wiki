@@ -6,7 +6,6 @@
 
 
 # ToDos
-- DoR
 
 
 
