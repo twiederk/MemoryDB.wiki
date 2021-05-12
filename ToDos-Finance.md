@@ -6,14 +6,15 @@
 
 
 # ToDos
-- parse one data row to SalesFigure
+- rename SalesFigure(s) to MoneyTransfer(s)?
+- rename reasonForPayement to reasonForTransfer
+- fix primitive obsession by creating a class for each property of MoneyTransfer
 - replace real data with dummy data in ParserTest
-- rename SalesFigure(s) to Transfer(s) or MoneyTransfer(s)?
-- rename reasonForPayement to reasonForTransfer or reason only
+
 - open file
-- parse each data row to SalesFigure
+- parse each data row to MoneyTransfer
 - locate data to read in file
-- return list of SalesFigure instances (SalesFigures)
+- return list of MoneyTransfer instances (MoneyTransfer)
 
 
 
