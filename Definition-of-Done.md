@@ -6,7 +6,7 @@
 - checked code with IntelliJ code inspection
 - squashed to one commit
 - merged into main branch
-- released version from main branch (remove -SNAPSHOT from version in build.gradle.kts)
+- released version from master branch (remove -SNAPSHOT from version in Project Settings > General > Application > Config > Description (project.godot))
 - pushed to GitHub
 - deleted feature branch
 - turned requirements into features of version
