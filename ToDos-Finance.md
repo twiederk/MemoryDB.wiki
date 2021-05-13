@@ -1,4 +1,5 @@
 # Requirements
++ mock database (jdbcTemplate) in CategoriesTest
 - load sales figures from file
 - read database location from application.properties
 
@@ -18,6 +19,5 @@
 
 
 # Ideas
-- mock database (jdbcTemplate) in CategoriesTest
 - replace testImplementation("com.nhaarman.mockitokotlin2:mockito-kotlin:2.2.0") with testImplementation("org.mockito.kotlin:mockito-kotlin")
-
+- replace content of TestFinanceDB with test data
