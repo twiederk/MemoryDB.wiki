@@ -6,8 +6,6 @@
 
 
 # ToDos
-- rename SalesFigure(s) to MoneyTransfer(s)?
-- rename reasonForPayement to reasonForTransfer
 - fix primitive obsession by creating a class for each property of MoneyTransfer
 - replace real data with dummy data in ParserTest
 
