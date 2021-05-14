@@ -1,15 +1,11 @@
 # Requirements
 + mock database (jdbcTemplate) in CategoriesTest
-- load sales figures from file
++ load money transfers from file
 - read database location from application.properties
 
 
 
 # ToDos
-- open file
-- parse each data row to MoneyTransfer
-- locate data to read in file
-- return list of MoneyTransfer instances (MoneyTransfer)
 
 
 
