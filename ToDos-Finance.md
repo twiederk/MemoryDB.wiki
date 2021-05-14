@@ -15,6 +15,7 @@
 
 # Know-How
 - Working with Dates in Kotlin (https://www.baeldung.com/kotlin/dates)
+- Reading from a File in Kotlin (https://www.baeldung.com/kotlin/read-file)
 
 
 
