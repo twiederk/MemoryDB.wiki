@@ -1,6 +1,4 @@
 # Requirements
-+ mock database (jdbcTemplate) in CategoriesTest
-+ load money transfers from file
 - read database location from application.properties
 
 
@@ -12,9 +10,6 @@
 
 
 # Know-How
-- Working with Dates in Kotlin (https://www.baeldung.com/kotlin/dates)
-- Reading from a File in Kotlin (https://www.baeldung.com/kotlin/read-file)
-- Spring Boot - Different Ways To Pass Application Properties (https://www.logicbig.com/tutorials/spring-framework/spring-boot/different-ways-to-pass-application-properties.html)
 
 
 
