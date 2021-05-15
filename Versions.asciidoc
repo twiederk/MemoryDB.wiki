@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date   
     
+|0.3.0
+a|* load money transfers from file
+* mock database (jdbcTemplate) in CategoriesTest
+|15.05.2021
+    
 |0.2.0
 a|* setup project (IntelliJ project, GitHub repository, Zeiterfassung)
 * connect to database
