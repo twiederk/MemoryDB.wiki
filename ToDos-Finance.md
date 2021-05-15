@@ -5,7 +5,6 @@
 
 # ToDos
 - read database location from application.properties
-- DoD
 
 
 
