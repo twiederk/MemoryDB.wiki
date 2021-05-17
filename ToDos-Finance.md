@@ -28,9 +28,11 @@
 - read money transfers from real file
 
 
+
 # Know-How
 
 
 
 # Ideas
+- display even and odd rows of money transfers in different colors
 
