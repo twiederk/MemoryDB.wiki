@@ -6,5 +6,6 @@
 - use Pull-Request feature of GitHub
 - check issue tracker for backlog
 - replace content of TestFinanceDB with test data
+- use package level functions for composable components
 
 
