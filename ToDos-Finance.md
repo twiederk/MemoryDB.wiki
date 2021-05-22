@@ -13,7 +13,6 @@
 
 
 # ToDos
-- align amount to right
 - remove loading from file from Composable MainWindow 
 
 
