@@ -13,19 +13,8 @@
 
 
 # ToDos
-- rename MoneyTransfer in MoneyTransferRaw
-- create MoneyTransfer containing data which is finally stored in database
-  - check ms access database
-  - valuta date
-  - sourceId
-  - reason for transfer
-  - amount
-  - currency? (always EUR)
-  - comment
-  - category 
-- support state (new, exist)
-- fix display of state, valuta, source, amount with currency, comment and category
 - read money transfers from real file
+- support state (new, exist)
 
 
 
