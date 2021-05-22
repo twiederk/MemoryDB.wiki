@@ -13,8 +13,8 @@
 
 
 # ToDos
-- read money transfers from real file
-- support state (new, exist)
+- align amount to right
+- remove loading from file from Composable MainWindow 
 
 
 
@@ -26,4 +26,4 @@ https://docs.spring.io/spring-framework/docs/5.3.7/kdoc-api/spring-framework/
 
 # Ideas
 - display even and odd rows of money transfers in different colors
-
+- display valuta in german date format
