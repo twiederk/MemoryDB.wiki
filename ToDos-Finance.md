@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-- display imported data as text only
++ display imported data as text only
 
 ## Technical
 + add ArchUnit
@@ -13,7 +13,6 @@
 
 
 # ToDos
-- remove loading from file from Composable MainWindow 
 
 
 
