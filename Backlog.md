@@ -7,5 +7,6 @@
 - replace content of TestFinanceDB with test data
 - display even and odd rows of money transfers in different colors
 - display valuta in german date format
+- pass filename as argument to main()
 
 
