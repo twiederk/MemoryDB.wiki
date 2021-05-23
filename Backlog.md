@@ -8,5 +8,8 @@
 - display even and odd rows of money transfers in different colors
 - display valuta in german date format
 - pass filename as argument to main()
+- check by commit of money transfer with same date, receiver and amount already exists in database
+- suggest payment instrument
+- suggest category
 
 
