@@ -3,7 +3,14 @@
 .Versions
 |===
 | Version | Features | Date   
-    
+
+|0.4.0
+a|* display new money transfers as text.
+* add ArchUnit tests.
+* add own banner.
+* use Mockito-Kotlin as mocking library.
+|23.05.2021
+
 |0.3.0
 a|* load money transfers from file
 * mock database (jdbcTemplate) in CategoriesTest
