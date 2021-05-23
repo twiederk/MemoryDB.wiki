@@ -1,8 +1,8 @@
 # Definition of Done
 
 - all code committed to VCS
-- Tests passed: 9 of 9 tests
-- Test coverage:  Class: 58% | Method: 73% | Line: 62% | Branch: 11%
+- Tests passed: 13 of 13 tests
+- Test coverage:  Class: 69% | Method: 70% | Line: 33% | Branch: 5%
 - checked code with IntelliJ code inspection
 - squashed to one commit
 - merged into main branch
