@@ -10,6 +10,9 @@
 
 
 # ToDos
+- watch Jetpack Compose basics | Workshop (https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
+- read Compose for Desktop: Milestone 4 Released (https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
+- check code of ToDo App (https://github.com/JetBrains/compose-jb/tree/master/examples/todoapp)
 
 
 
