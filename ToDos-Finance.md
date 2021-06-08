@@ -1,9 +1,9 @@
 # Requirements
 ## Business
 - allow to edit money transfer
-  - drop down for payment instrument
-  - drop down for category
   + input text for comment
+  - drop down for category
+  - drop down for payment instrument
 
 ## Technical
 
