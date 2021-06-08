@@ -22,4 +22,6 @@
 
 # Ideas
 - add keyboard support to GUI (use tabs to select GUI controls)
+- display category drop down below text field
+- allow to search category drop down
 
