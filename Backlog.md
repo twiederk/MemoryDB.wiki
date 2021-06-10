@@ -11,5 +11,8 @@
 - check by commit of money transfer with same date, receiver and amount already exists in database
 - suggest payment instrument
 - suggest category
+- add keyboard support to GUI (use tabs to select GUI controls)
+- allow to search category drop down
+
 
 
