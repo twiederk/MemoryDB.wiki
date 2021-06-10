@@ -4,6 +4,12 @@
 |===
 | Version | Features | Date   
 
+|0.5.0
+a|* add input text for comment
+* add drop down for category
+* add drop down for payment instrument
+|10.06.2021
+
 |0.4.0
 a|* display new money transfers as text.
 * add ArchUnit tests.
