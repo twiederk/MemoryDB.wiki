@@ -11,7 +11,8 @@
 
 
 # ToDos
-- watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
+- suggest payment instrument
+- sort payment instruments alphabetically
 - rename properties of data classes to differ from class name
   - entryDate
   - valutaDate
@@ -21,9 +22,8 @@
   - hashTag
   - reasonForTransfer
   - currency
-- validate data before commit to database
 - change/hide commit button after successful commit of money transfer
-- replace MoneyTransferService with MoneyTransfers class
+- watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
 
 
 
@@ -32,4 +32,6 @@
 
 
 # Ideas
+- replace MoneyTransferService with MoneyTransfers class
+- validate data before commit to database
 
