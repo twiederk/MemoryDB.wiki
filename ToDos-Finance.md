@@ -1,9 +1,10 @@
 # Requirements
 ## Business
-- pass filename as argument to main()
++ pass filename as argument to main()
+- commit data in database by pressing commit button
 - suggest payment instrument
 - suggest category
-- commit data in database by pressing commit button
+
 
 ## Technical
 
