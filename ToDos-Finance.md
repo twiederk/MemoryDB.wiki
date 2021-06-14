@@ -13,15 +13,6 @@
 # ToDos
 - suggest payment instrument
 - sort payment instruments alphabetically
-- rename properties of data classes to differ from class name
-  - entryDate
-  - valutaDate
-  - recipient
-  - postingText
-  - ingCategory
-  - hashTag
-  - reasonForTransfer
-  - currency
 - watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
 
 
