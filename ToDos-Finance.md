@@ -22,7 +22,6 @@
   - hashTag
   - reasonForTransfer
   - currency
-- change/hide commit button after successful commit of money transfer
 - watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
 
 
