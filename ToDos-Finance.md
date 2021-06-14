@@ -11,7 +11,9 @@
 
 
 # ToDos
-- suggest payment instrument
+- dry arrange block of MoneyTransferServiceTest
+- replace default-/visa-/paypalPaymentInstrument function with properties and delegate by
+- suggestPaymentInstrument should be called by each money transfer separatly and return the suggest payment instrument
 - sort payment instruments alphabetically
 - watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
 
