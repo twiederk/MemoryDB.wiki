@@ -1,5 +1,5 @@
 - gradle clean
 - gradle build
-- copy new jar to C:\Program Files\Finance
-- update version in C:\Program Files\Finance\Finance.bat
+- copy new jar to C:\Daten\Finanzen\Umsaetze
+- update version in C:\Daten\Finanzen\Umsaetze\Finance.bat
 
