@@ -2,7 +2,7 @@
 ## Business
 + pass filename as argument to main()
 + commit data in database by pressing commit button
-- suggest payment instrument
++ suggest payment instrument
 - suggest category
 
 
@@ -11,9 +11,7 @@
 
 
 # ToDos
-- dry arrange block of MoneyTransferServiceTest
-- replace default-/visa-/paypalPaymentInstrument function with properties and delegate by
-- suggestPaymentInstrument should be called by each money transfer separatly and return the suggest payment instrument
+- replace map of payment instrument rules with list of PaymentInsturmentRule instances
 - sort payment instruments alphabetically
 - watch [Jetpack Compose basics](https://www.youtube.com/watch?v=qvDo0SKR8-k&list=WL&index=3)
 
