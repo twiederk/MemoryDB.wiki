@@ -8,7 +8,7 @@
 
 
 ## Technical
-- DoR
+- display EmptyPaymentInstrument and EmptyCategory in different color
 
 
 
