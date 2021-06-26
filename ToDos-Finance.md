@@ -4,7 +4,8 @@
 
 
 ## Technical
-- release
+- DoR
+
 
 
 # ToDos
