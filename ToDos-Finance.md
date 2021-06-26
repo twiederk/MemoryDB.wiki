@@ -1,6 +1,9 @@
 # Requirements
 ## Business
-
+- add new category rules
+  - VISA REWE OEVUENC BEKAR OHG => Lebensmittel
+  - Getraenkemarkt Ostheimer GmbH => Lebensmittel
+  - Telekom Deutschland GmbH => Telefon Telekom
 
 
 ## Technical
@@ -17,7 +20,5 @@
 
 
 # Ideas
-- VISA REWE OEVUENC BEKAR OHG => Lebensmittel
-- Getraenkemarkt Ostheimer GmbH => Lebensmittel
-- Telekom Deutschland GmbH => Telefon Telekom
+
 
