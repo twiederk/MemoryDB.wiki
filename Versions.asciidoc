@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date
 
+|1.1.0
+a|* add new category rules
+* display EmptyPaymentInstrument and EmptyCategory in different color
+|26.06.2021 
+
 |1.0.0
 a|* pass filename as argument to main()
 * commit data in database by pressing commit button
