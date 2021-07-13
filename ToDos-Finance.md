@@ -23,4 +23,5 @@
 * s.Oliver Bernd Freier GmbH + Co.KG -> 6
 * Bundesagentur fur Arbeit - Familienkasse -> 67
 * IONOS SE -> 114
+* VISA ROSSMANN 3216 -> 24
 
