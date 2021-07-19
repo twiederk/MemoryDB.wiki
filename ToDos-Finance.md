@@ -25,4 +25,6 @@
 * Bundesagentur fur Arbeit - Familienkasse -> 67
 * IONOS SE -> 114
 * VISA ROSSMANN 3216 -> 24
+* AOK Bayern -> 130
+* VISA ALLDRINK GROSSWALLSTAD -> 19
 
