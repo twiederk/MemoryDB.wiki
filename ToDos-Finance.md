@@ -30,6 +30,8 @@
 * VISA DM-DROGERIE MARKT -> 24
 * AOK Bayern -> 130
 * VISA TAKKO 1609 -> 6
+* myToys.de GmbH -> 6
+* Kath. Kirchenstiftung Grosswallstad t -> 80
 
 
 
