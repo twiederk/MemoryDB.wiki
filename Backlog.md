@@ -12,6 +12,8 @@
 - replace MoneyTransferService with MoneyTransfers class
 - validate data before commit to database
 - display version in banner und GUI
+- File(path).useLines { lines -> lines.sumBy {it.length } }
+
 
 
 
