@@ -13,6 +13,8 @@
 # ToDos
 * Extract Composable components in separate files
 * use LazyColumn and items for CategoryList
+* DoD
+* Release
 
 
 
