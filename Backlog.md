@@ -1,6 +1,5 @@
 - how to test screens in Jetpack for Desktop?
 - increase coverage in gui package
-- filter list of categories by name
 - close cmd window after starting app with Finance.bat
 - replace content of TestFinanceDB with test data
 - display even and odd rows of money transfers in different colors
@@ -13,6 +12,9 @@
 - validate data before commit to database
 - display version in banner und GUI
 - File(path).useLines { lines -> lines.sumBy {it.length } }
+* Focus SearchView in CategorySearchView
+* use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
+* use LazyColumn and items for CategoryList
 
 
 
