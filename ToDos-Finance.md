@@ -6,7 +6,7 @@
 ## Technical
 * [DONE] update dependencies
 * [DONE] use "remember by" instead of "remember =" to get type automatically converted instead of using ".value"
-* VISA AMZNPRIME DE*9H56P3UY5 => 23 (Amazon Prime)
+* [DONE] VISA AMZNPRIME DE*9H56P3UY5 => 23 (Amazon Prime)
 
 
 
