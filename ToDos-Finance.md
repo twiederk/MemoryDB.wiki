@@ -22,8 +22,8 @@
 
 
 # Ideas
-
-- use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
+* Focus SearchView in CategorySearchView
+* use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
 
 
 
