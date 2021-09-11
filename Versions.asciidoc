@@ -8,6 +8,10 @@
 a|* add category search
 |10.09.2021
 
+|1.2.0
+a|* add new rules
+|01.08.2021
+
 |1.1.0
 a|* add new category rules
 * display EmptyPaymentInstrument and EmptyCategory in different color
