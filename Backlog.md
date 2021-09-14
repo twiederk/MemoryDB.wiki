@@ -1,3 +1,4 @@
+* display scrollbars
 * set focus in SearchView of CategorySearchView
 * SearchView should stay on top of CategoryList and should not scroll
 * how to test screens in Jetpack for Desktop?
