@@ -6,7 +6,6 @@
 
 
 ## Technical
-* File(path).useLines { lines -> lines.sumBy {it.length } }
 
 
 
