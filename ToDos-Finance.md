@@ -11,10 +11,12 @@
 
 
 # ToDos
+* fix test MoneyTransferServiceTest
+  * check return statement "result != null && result > 0"
 * implement display of result of save
   * TRUE = DONE (green)
   * FALSE = REJECTED (red)
-* check return statement "result != null && result > 0"
+
 
 
 # Know-How
