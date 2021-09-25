@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date
 
+|1.4.0
+a|* add display amount always with two digits
+* add check for duplicate transactions
+|25.09.2021
+
 |1.3.0
 a|* add category search
 |10.09.2021
