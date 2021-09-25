@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date
 
+
+|1.5.0
+a|* remove ING category
+|25.09.2021
+
 |1.4.0
 a|* add display amount always with two digits
 * add check for duplicate transactions
