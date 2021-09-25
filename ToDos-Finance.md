@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] always display two digits
-* check by commit of money transfer with same date, receiver and amount already exists in database
+* [DONE] check by commit of money transfer with same date, receiver and amount already exists in database
 
 
 
@@ -11,10 +11,8 @@
 
 
 # ToDos
-* implement display of result of save
-  * TRUE = DONE (green)
-  * FALSE = REJECTED (red)
-
+* DoD
+* Release
 
 
 # Know-How
