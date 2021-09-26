@@ -1,5 +1,7 @@
 * display scrollbars
 * set focus in SearchView of CategorySearchView
+* use isDuplicateTransaction to hide already existing transaction => this would remove the manual step to set "erledigt" in IBBR
+* display version in banner und GUI
 * SearchView should stay on top of CategoryList and should not scroll
 * how to test screens in Jetpack for Desktop?
 * increase coverage in gui package
@@ -12,7 +14,7 @@
 * sort payment instruments alphabetically
 * replace MoneyTransferService with MoneyTransfers class
 * validate data before commit to database
-* display version in banner und GUI
+
 * use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
 * use LazyColumn and items for CategoryList
 
