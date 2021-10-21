@@ -1,12 +1,13 @@
 * display scrollbars
 * set focus in SearchView of CategorySearchView
+* replace content of TestFinanceDB with test data
+* convert finance project to public, move wiki to finance project
 * use isDuplicateTransaction to hide already existing transaction => this would remove the manual step to set "erledigt" in IBBR
 * display version in banner und GUI
 * SearchView should stay on top of CategoryList and should not scroll
 * how to test screens in Jetpack for Desktop?
 * increase coverage in gui package
 * close cmd window after starting app with Finance.bat
-* replace content of TestFinanceDB with test data
 * display even and odd rows of money transfers in different colors
 * display valuta in german date format
 * add keyboard support to GUI (use tabs to select GUI controls)
