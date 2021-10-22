@@ -1,7 +1,4 @@
-* display scrollbars
 * set focus in SearchView of CategorySearchView
-* replace content of TestFinanceDB with test data
-* convert finance project to public, move wiki to finance project
 * use isDuplicateTransaction to hide already existing transaction => this would remove the manual step to set "erledigt" in IBBR
 * display version in banner und GUI
 * SearchView should stay on top of CategoryList and should not scroll
