@@ -3,7 +3,7 @@
 * [DONE] rename from Finance App to Finance Application
 * [DONE] display version in GUI
 * [DONE] display end row to signal end of transaction list
-* KERNenergie GmbH -> 19 (Lebensmittel)
+* [DONE] KERNenergie GmbH -> 19 (Lebensmittel)
 
 
 
