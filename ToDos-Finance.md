@@ -11,7 +11,7 @@
 
 
 # ToDos
-
+* import androidx.compose.desktop.Window is deprecated
 
 
 # Know-How
