@@ -1,7 +1,8 @@
 # Requirements
 ## Business
+* [DONE] display version in GUI
+* [DONE] rename from Finance App to Finance Application
 * display scrollbars
-* rename from Finance App to Finance Application
 * KERNenergie GmbH -> 19 (Lebensmittel)
 
 
