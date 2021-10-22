@@ -1,9 +1,10 @@
 # Requirements
 ## Business
-* [DONE] display version in GUI
 * [DONE] rename from Finance App to Finance Application
-* display scrollbars
+* [DONE] display version in GUI
+* [DONE] display end row to signal end of transaction list
 * KERNenergie GmbH -> 19 (Lebensmittel)
+
 
 
 ## Technical
@@ -13,6 +14,7 @@
 
 # ToDos
 * import androidx.compose.desktop.Window is deprecated
+* display scrollbars
 
 
 # Know-How
